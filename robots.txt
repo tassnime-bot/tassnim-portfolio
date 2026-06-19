@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tassnime-bot.github.io/tassnim-portfolio/sitemap.xml
